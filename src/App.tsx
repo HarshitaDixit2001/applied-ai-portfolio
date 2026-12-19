@@ -1,4 +1,4 @@
-
+﻿
 import {
   ArrowDown,
   ArrowRight,
@@ -20,7 +20,7 @@ import "./App.css";
 const projects = [
   {
     number: "01",
-    category: "AI PLATFORM · EVALUATION & GOVERNANCE",
+    category: "AI PLATFORM Â· EVALUATION & GOVERNANCE",
     title: "Enterprise AI Reliability & Deployment Platform",
     description:
       "A centralized platform for evaluating AI applications, comparing model configurations, tracking quality and operational metrics, and supporting governed release decisions.",
@@ -37,7 +37,7 @@ const projects = [
   },
   {
     number: "02",
-    category: "GENERATIVE AI · RAG · KNOWLEDGE ASSISTANT",
+    category: "GENERATIVE AI Â· RAG Â· KNOWLEDGE ASSISTANT",
     title: "AI Accounting Copilot",
     description:
       "A retrieval-augmented accounting assistant that answers questions using domain knowledge, validates supporting evidence, and handles financial transaction workflows.",
@@ -53,7 +53,7 @@ const projects = [
   },
   {
     number: "03",
-    category: "AGENTIC AI · RAG · DEVELOPER TOOLS",
+    category: "AGENTIC AI Â· RAG Â· DEVELOPER TOOLS",
     title: "AI Production Debugging Copilot",
     description:
       "An AI-powered debugging assistant that orchestrates tools to retrieve and analyze logs, technical documentation, historical incidents, and code.",
@@ -174,7 +174,7 @@ function App() {
 
             <a
               className="button button-secondary"
-              href="/files/Harshita_Dixit_Resume.pdf"
+              href={`${import.meta.env.BASE_URL}files/Harshita_Dixit_Resume.pdf`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -232,7 +232,7 @@ function App() {
                 Building and learning
               </span>
               <span className="code-card-tags">
-                Python <span>·</span> AI <span>·</span> Engineering
+                Python <span>Â·</span> AI <span>Â·</span> Engineering
               </span>
             </div>
           </div>
@@ -363,7 +363,7 @@ function App() {
                 <h3>Full Stack Software Developer</h3>
                 <p className="experience-company">GenSoftech</p>
               </div>
-              <span className="experience-date">September 2026 – Present</span>
+              <span className="experience-date">September 2026 â€“ Present</span>
             </div>
             <ul>
               <li>Develop full-stack enterprise applications using C#, .NET 8, ASP.NET Core MVC, ASP.NET Core Web API and SQL Server.</li>
@@ -379,7 +379,7 @@ function App() {
                 <h3>Junior Software Developer</h3>
                 <p className="experience-company">Vista Neotech Pvt. Ltd.</p>
               </div>
-              <span className="experience-date">September 2023 – August 2024</span>
+              <span className="experience-date">September 2023 â€“ August 2024</span>
             </div>
             <ul>
               <li>Developed and enhanced an MLM business platform using ASP.NET MVC, C#, SQL Server, JavaScript, jQuery and AJAX.</li>
@@ -395,7 +395,7 @@ function App() {
                 <h3>Software Developer Intern</h3>
                 <p className="experience-company">Vista Neotech Pvt. Ltd.</p>
               </div>
-              <span className="experience-date">March 2023 – August 2023</span>
+              <span className="experience-date">March 2023 â€“ August 2023</span>
             </div>
             <ul>
               <li>Developed and optimized 30+ SQL Server stored procedures for application modules and reporting workflows.</li>
@@ -473,7 +473,7 @@ function App() {
           <span>Harshita Dixit</span>
         </a>
         <p>Designed and built with React & TypeScript.</p>
-        <a href="#home">Back to top ↑</a>
+        <a href="#home">Back to top â†‘</a>
       </footer>
     </main>
   );
@@ -484,4 +484,5 @@ function ArrowUpRight() {
 }
 
 export default App;
+
 
