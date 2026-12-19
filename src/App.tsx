@@ -13,6 +13,7 @@ import {
   Database,
   Code2,
   ExternalLink,
+  FileText
 } from "lucide-react";
 import "./App.css";
 
@@ -124,6 +125,8 @@ function App() {
           <a href="#about">About</a>
           <a href="#focus">Expertise</a>
           <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
           <a href="#skills">Skills</a>
         </nav>
 
@@ -159,6 +162,7 @@ function App() {
             <a className="button button-primary" href="#projects">
               Explore my work <ArrowRight size={17} />
             </a>
+
             <a
               className="button button-secondary"
               href="https://github.com/HarshitaDixit2001"
@@ -166,6 +170,15 @@ function App() {
               rel="noreferrer"
             >
               <Code2 size={17} /> GitHub
+            </a>
+
+            <a
+              className="button button-secondary"
+              href="/files/Harshita_Dixit_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <FileText size={17} /> Download Resume
             </a>
           </div>
 
@@ -337,11 +350,101 @@ function App() {
         </div>
       </section>
 
+      <section className="experience-section section-shell" id="experience">
+        <div className="section-heading">
+          <p className="eyebrow">04 / EXPERIENCE</p>
+          <h2>Where I've <span>worked.</span></h2>
+        </div>
+
+        <div className="experience-list">
+          <article className="experience-card">
+            <div className="experience-header">
+              <div>
+                <h3>Full Stack Software Developer</h3>
+                <p className="experience-company">GenSoftech</p>
+              </div>
+              <span className="experience-date">September 2026 – Present</span>
+            </div>
+            <ul>
+              <li>Develop full-stack enterprise applications using C#, .NET 8, ASP.NET Core MVC, ASP.NET Core Web API and SQL Server.</li>
+              <li>Build REST APIs and database operations using Dapper, SQL queries, stored procedures, functions and transactions.</li>
+              <li>Develop interactive interfaces using Razor Views, JavaScript, jQuery, AJAX and Bootstrap.</li>
+              <li>Implement authentication, authorization, real-time notifications and external integrations using claims, SignalR, Firebase Cloud Messaging and Shiprocket APIs.</li>
+            </ul>
+          </article>
+
+          <article className="experience-card">
+            <div className="experience-header">
+              <div>
+                <h3>Junior Software Developer</h3>
+                <p className="experience-company">Vista Neotech Pvt. Ltd.</p>
+              </div>
+              <span className="experience-date">September 2023 – August 2024</span>
+            </div>
+            <ul>
+              <li>Developed and enhanced an MLM business platform using ASP.NET MVC, C#, SQL Server, JavaScript, jQuery and AJAX.</li>
+              <li>Designed and implemented 25+ REST APIs and 100+ SQL Server stored procedures supporting KYC, billing, payouts, wallet and reporting modules.</li>
+              <li>Improved reporting performance by approximately 50% through SQL query optimization, asynchronous data retrieval and AJAX/JSON communication.</li>
+              <li>Debugged application issues and optimized backend workflows, reporting logic and database operations.</li>
+            </ul>
+          </article>
+
+          <article className="experience-card">
+            <div className="experience-header">
+              <div>
+                <h3>Software Developer Intern</h3>
+                <p className="experience-company">Vista Neotech Pvt. Ltd.</p>
+              </div>
+              <span className="experience-date">March 2023 – August 2023</span>
+            </div>
+            <ul>
+              <li>Developed and optimized 30+ SQL Server stored procedures for application modules and reporting workflows.</li>
+              <li>Built and enhanced UI components using HTML, CSS, JavaScript and ASP.NET MVC.</li>
+              <li>Assisted with debugging, testing and implementing software features based on functional requirements.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section className="education-section section-shell" id="education">
+        <div className="section-heading">
+          <p className="eyebrow">05 / EDUCATION</p>
+          <h2>Academic <span>background.</span></h2>
+        </div>
+
+        <div className="education-list">
+          <article className="education-card">
+            <div>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p className="education-institution">Amity University Online</p>
+              <p className="education-specialization">
+                Artificial Intelligence & Machine Learning
+              </p>
+            </div>
+            <span className="education-date">2026</span>
+          </article>
+
+          <article className="education-card">
+            <div>
+              <h3>Bachelor of Arts (B.A.)</h3>
+              <p className="education-institution">
+                Delhi University School of Open Learning
+              </p>
+              <p className="education-specialization">
+                Political Science (Honours)
+              </p>
+            </div>
+            <span className="education-date">2024</span>
+          </article>
+        </div>
+      </section>
+
       <section className="skills-section section-shell" id="skills">
         <div className="section-heading">
-          <p className="eyebrow">04 / TOOLKIT</p>
+          <p className="eyebrow">06 / TOOLKIT</p>
           <h2>Technologies I <span>use.</span></h2>
         </div>
+
         <div className="skills-grid">
           {skills.map((skill) => (
             <span className="skill-tag" key={skill}>
@@ -352,17 +455,21 @@ function App() {
       </section>
 
       <section className="contact-section section-shell" id="contact">
-        <p className="eyebrow">05 / CONTACT</p>
-        <h2>Have an interesting<br /><span>AI problem to solve?</span></h2>
+        <div className="section-heading">
+          <p className="eyebrow">07 / CONTACT</p>
+          <h2>Have an interesting<br /><span>AI problem to solve?</span></h2>
+        </div>
+
         <p>I'm interested in building useful, reliable AI applications.</p>
-        <a className="button button-primary" href="mailto:YOUR_EMAIL@example.com">
+
+        <a className="button button-primary" href="mailto:harshitadixit.aiml@gmail.com">
           Get in touch <ArrowRight size={17} />
         </a>
       </section>
 
       <footer className="footer section-shell">
         <a className="brand" href="#home">
-          <span className="brand-mark">H</span>
+          <span className="brand-mark">HD</span>
           <span>Harshita Dixit</span>
         </a>
         <p>Designed and built with React & TypeScript.</p>
@@ -377,3 +484,4 @@ function ArrowUpRight() {
 }
 
 export default App;
+
