@@ -13,7 +13,8 @@ import {
   Database,
   Code2,
   ExternalLink,
-  FileText
+  FileText,
+  ArrowUp
 } from "lucide-react";
 import "./App.css";
 
@@ -473,7 +474,7 @@ function App() {
           <span>Harshita Dixit</span>
         </a>
         <p>Designed and built with React & TypeScript.</p>
-        <a href="#home">Back to top â†‘</a>
+        <a href="#home">Back to top <ArrowUp size={16} /></a>
       </footer>
     </main>
   );
